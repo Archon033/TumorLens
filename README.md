@@ -1,4 +1,4 @@
-# Brain Tumour Detection & Segmentation
+# Brain MRI Tumour Detection & Segmentation
 
 > YOLO12-seg instance segmentation + Flask REST backend + PyQt5 desktop client, with direct DICOM reading, lesion risk grading and result export.
 
