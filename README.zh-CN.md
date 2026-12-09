@@ -1,6 +1,6 @@
-# 脑肿瘤 MRI 检测与分割系统
+# TumorLens
 
-> YOLO12-seg 实例分割 + Flask 后端 + PyQt5 桌面客户端，支持 DICOM 直接读取、病灶风险分级与结果导出。
+> 脑肿瘤 MRI 检测与分割：YOLO12-seg 实例分割 + Flask 后端 + PyQt5 桌面客户端，支持 DICOM 直接读取、病灶风险分级与结果导出。
 
 中文 | [English](README.md)
 
