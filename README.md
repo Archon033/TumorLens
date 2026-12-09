@@ -76,3 +76,7 @@ Trained on [My First Project (yen-rw9vz)](https://universe.roboflow.com/yen-rw9v
 - No systematic evaluation on an independent test set, so no mAP / Dice figures are reported
 - The grading thresholds (5000 / 2000 px) are empirical and not clinically validated
 - A course / competition prototype — **not a medical diagnostic device**
+
+## License
+
+MIT — see [LICENSE](LICENSE).
