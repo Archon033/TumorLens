@@ -1,0 +1,28 @@
+@startuml
+skinparam componentStyle rectangle
+skinparam shadowing false
+title 脑肿瘤智能检测与诊断系统 — 架构与数据流
+
+actor "医生" as doc
+component "PyQt5 前端界面" as fe
+component "Flask REST API" as be
+component "YOLO12-seg\n实例分割推理" as mdl
+database "图像缓存（内存）" as cache
+folder "DICOM / PNG / JPG" as files
+
+doc --> fe : 选择影像、调节阈值
+files --> be : 上传
+fe --> be : POST /predict
+be --> mdl : predict()
+mdl --> be : bbox / mask / 类别 / 置信度
+be --> cache : 存原图、mask、标注图
+be --> fe : JSON + image_id / mask_id
+fe --> be : GET /image/{id}
+be --> fe : 图像字节流
+
+note bottom of be
+  前端与后端走 HTTP/JSON；
+  后端调用模型走 Python API；
+  图像缓存在内存，原文件留在本地磁盘
+end note
+@enduml
