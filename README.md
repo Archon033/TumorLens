@@ -1,6 +1,8 @@
 # 脑肿瘤 MRI 检测与分割系统
 
 > YOLO12-seg 实例分割 + Flask 后端 + PyQt5 桌面客户端，支持 DICOM 直接读取、病灶风险分级与结果导出。
+中文 | [English](README.en.md)
+
 
 面向脑部 MRI 的辅助诊断原型：医生在桌面客户端里选一张影像（DICOM 或 PNG/JPG），后端调用分割模型返回病灶的 bbox、mask 与分级建议，前端叠加显示并支持导出。
 
