@@ -2,7 +2,7 @@
 
 > YOLO12-seg instance segmentation + Flask REST backend + PyQt5 desktop client, with direct DICOM reading, lesion risk grading and result export.
 
-[中文](README.zh-CN.md) | English
+English | [中文](README.zh-CN.md)
 
 A prototype assisting brain MRI diagnosis: the clinician picks an image (DICOM or PNG/JPG) in a desktop client, the backend runs the segmentation model and returns bounding boxes, masks and a grading suggestion, which the client overlays and can export.
 
